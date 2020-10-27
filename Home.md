@@ -1,5 +1,7 @@
 MIDI Mixer One operates as a standard MIDI controller with knobs sending Control Change values and keys sending note on/off messages.
 
+By default key 8 sends all the current knob values (and no note message).
+
 ![MIDI Mixer One photo](https://github.com/markwheeler/midi-mixer-one/blob/main/images/midi-mixer-one-01.jpg)
 
 ## Ableton Live Remote Script
