@@ -1,8 +1,15 @@
 MIDI Mixer One operates as a standard MIDI controller with knobs sending Control Change values and keys sending note on/off messages.
 
-By default, key 8 sends all the current knob values (and no note message) to get the receiver in sync with the controller.
+By default, key 1 sends all the current knob values (and no note message) to get the receiver in sync with the controller.
 
 [[DIY Guide|DIY]]
+
+## Configuration
+
+Use the [Web configuration tool](https://www.markeats.com/controller-config/) to adjust MIDI channels, CCs, etc.
+You'll need a browser that supports WebMIDI (eg, Chrome).
+
+![Web config screenshot](https://github.com/markwheeler/midi-mixer-one/blob/main/images/web-config.png)
 
 ## Updating the Firmware
 
