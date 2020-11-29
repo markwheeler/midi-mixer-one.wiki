@@ -8,6 +8,3 @@ The [BOM](https://github.com/markwheeler/midi-mixer-one/blob/main/bom.csv) lists
 Included are Front Panel Designer files for a simple front and back panel.
 
 Contact me if you're thinking about building one, I may have PCBs.
-
-## Firmware
-MIDI paramaters are defined at the top for editing the channel, CCs, etc. By default, button 8 is dedicated to sending all CC values to make the receiver match the controller.
