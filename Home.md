@@ -6,10 +6,12 @@ By default, key 1 sends all the current knob values (and no note message) to get
 
 ## Configuration
 
-Use the [Web configuration tool](https://www.markeats.com/controller-config/) to adjust MIDI channels, CCs, etc.
+Use the [web configuration tool](https://www.markeats.com/controller-config/) to adjust MIDI channels, CCs, etc.
 You'll need a browser that supports WebMIDI (eg, Chrome).
 
+<a href="https://www.markeats.com/controller-config/">
 <img alt="Web config screenshot" src="https://github.com/markwheeler/midi-mixer-one/blob/main/images/web-config-01.png" width="707">
+</a>
 
 ## Updating the Firmware
 
