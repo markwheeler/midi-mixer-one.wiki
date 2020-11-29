@@ -4,8 +4,18 @@ By default, key 8 sends all the current knob values (and no note message) to get
 
 [[DIY Guide|DIY]]
 
+## Updating the Firmware
+
+1. Connect the controller to your computer.
+2. Download the [latest release](https://github.com/markwheeler/midi-mixer-one/releases) hex file.
+3. Download [Teensy Loader](https://www.pjrc.com/teensy/loader.html), open the hex file with it and make sure Auto is enabled.
+4. Push down (don't hold) the small white button inside the controller, next to the orange LED. A toothpick works well here – don't use anything metal.
+5. The LED will turn off momentarily and Teensy Loader will display a brief message. That's it!
+
 ## Ableton Live Remote Script
-This is fairly specific to my own workflow but included as a basis for customization. The script only maps the buttons, leaving the knobs to be assigned using standard MIDI mapping. [How to install remote scripts](https://help.ableton.com/hc/en-us/articles/209072009-Installing-third-party-remote-scripts).
+This is fairly specific to my own workflow but included as a basis for customization. The script only maps the buttons, leaving the knobs to be assigned using standard MIDI mapping.
+
+[How to install remote scripts](https://help.ableton.com/hc/en-us/articles/209072009-Installing-third-party-remote-scripts).
 
 
 ![MIDI Mixer One photo](https://github.com/markwheeler/midi-mixer-one/blob/main/images/midi-mixer-one-01.jpg)
