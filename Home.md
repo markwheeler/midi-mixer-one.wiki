@@ -15,7 +15,7 @@ You'll need a browser that supports WebMIDI (eg, Chrome).
 
 ## Updating the Firmware
 
-You can check the firmware version in the web configuration tool.
+You can check the firmware version in the web configuration tool. To update:
 
 1. Connect the controller to your computer.
 2. Download the [latest release](https://github.com/markwheeler/midi-mixer-one/releases) hex file.
