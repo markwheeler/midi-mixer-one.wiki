@@ -15,6 +15,8 @@ You'll need a browser that supports WebMIDI (eg, Chrome).
 
 ## Updating the Firmware
 
+You can check the firmware version in the web configuration tool.
+
 1. Connect the controller to your computer.
 2. Download the [latest release](https://github.com/markwheeler/midi-mixer-one/releases) hex file.
 3. Download [Teensy Loader](https://www.pjrc.com/teensy/loader.html), open the hex file with it and make sure Auto is enabled.
