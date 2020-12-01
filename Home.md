@@ -1,4 +1,4 @@
-MIDI Mixer One operates as a standard MIDI controller with knobs sending Control Change values and keys sending note on/off messages.
+MIDI Mixer One operates as a standard USB MIDI controller with knobs sending Control Change values and keys sending note on/off messages.
 
 By default, key 1 sends all the current knob values (and no note message) to get the receiver in sync with the controller.
 
